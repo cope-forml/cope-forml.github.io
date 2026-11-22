@@ -37,7 +37,7 @@
 <header class="site-header site-container">
   <a href="{{ '/' | url }}" class="brand" aria-label="FoRML home">FoRML<span class="brand-affiliation">University of Copenhagen</span></a>
   <nav class="site-nav" aria-label="Main navigation">
-    {% for label, href in [['People', '/people/'], ['Publications', '/publications/'], ['Blog', '/blog/'], ['News', '/news/'], ['Openings', '/openings/']] %}
+    {% for label, href in [['People', '/people/'], ['Publications', '/publications/'], ['Teaching', '/teaching/'], ['Blog', '/blog/'], ['News', '/news/'], ['Openings', '/openings/']] %}
       <a href="{{ href | url }}" class="nav-link"{% if href in page.url %} aria-current="page"{% endif %}>{{ label }}</a>
     {% endfor %}
   </nav>
