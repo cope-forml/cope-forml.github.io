@@ -1,0 +1,120 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Teaching blocks and syllabi for our machine learning courses at the University of Copenhagen." />
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-69X81VG1GW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-69X81VG1GW');
+</script>
+  <title>Teaching | Foundations of Responsible Machine Learning @ UCPH</title>
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="FoRML Blog RSS" href="/blog/rss.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header site-container">
+  <a href="/" class="brand" aria-label="FoRML home">FoRML<span class="brand-affiliation">University of Copenhagen</span></a>
+  <nav class="site-nav" aria-label="Main navigation">
+    
+      <a href="/people/" class="nav-link">People</a>
+    
+      <a href="/publications/" class="nav-link">Publications</a>
+    
+      <a href="/teaching/" class="nav-link" aria-current="page">Teaching</a>
+    
+      <a href="/blog/" class="nav-link">Blog</a>
+    
+      <a href="/news/" class="nav-link">News</a>
+    
+      <a href="/openings/" class="nav-link">Openings</a>
+    
+  </nav>
+</header>
+
+<main id="main-content" class="site-container inner-main">
+  
+<header class="page-heading">
+  <h1>Teaching</h1>
+  <p class="mt-3">Our group teaches the following courses at the University of Copenhagen’s Department of Computer Science (DIKU).</p>
+</header>
+
+<section class="teaching-course" aria-labelledby="primal">
+  <h2 class="section-heading" id="primal"><a href="https://kurser.ku.dk/course/NDAK26000U/">Privacy in Machine Learning (PriMaL)</a></h2>
+  <p class="course-term"><strong>Autumn · Block 1</strong> · Late August to early November</p>
+  <ul>
+    <li><strong>Privacy attacks</strong> — what a trained model can reveal about individuals in its training data.</li>
+    <li><strong>Differential privacy</strong> — how to define privacy guarantees and implement learning algorithms that satisfy them.</li>
+    <li><strong>Differentially private empirical risk minimisation</strong> — minimising training loss under a privacy constraint and bounding the excess empirical risk.</li>
+    <li><strong>Private learning theory</strong> — how privacy requirements affect the sample size needed to achieve a given prediction error.</li>
+    <li><strong>Lower bound techniques in differential privacy</strong> — proving how much data any private algorithm needs to reach a target accuracy in the worst case.</li>
+    <li><strong>Federated learning</strong> — training a shared model across clients that keep their datasets local.</li>
+  </ul>
+  <h3 class="entry-title">Past iterations</h3>
+  <p>Block 1 · 2023, 2024, 2025, 2026</p>
+</section>
+
+<section class="teaching-course" aria-labelledby="mlb">
+  <h2 class="section-heading" id="mlb"><a href="https://kurser.ku.dk/course/NDAK22001U/">Machine Learning B (MLB)</a></h2>
+  <p class="course-term"><strong>Spring · Block 4</strong> · Late April to late June</p>
+  <ul>
+    <li><strong>Optimisation</strong> — convexity, constrained optimisation and the convergence of stochastic gradient descent.</li>
+    <li><strong>Information theory and concentration</strong> — entropy, KL divergence and concentration inequalities.</li>
+    <li><strong>VC uniform convergence</strong> — using VC dimension to bound the gap between training and population error uniformly over a hypothesis class.</li>
+    <li><strong>PAC-Bayesian bounds</strong> — generalisation guarantees for randomised predictors, with applications to majority votes.</li>
+    <li><strong>Online learning mistake bounds</strong> — bounding the number of prediction mistakes a learner makes on a realisable sequence of examples.</li>
+    <li><strong>Kernel methods</strong> — kernel functions, reproducing kernel Hilbert spaces and support vector machines.</li>
+    <li><strong>Ensemble learning</strong> — weighted majority votes and boosting methods such as AdaBoost and XGBoost.</li>
+  </ul>
+  <h3 class="entry-title">Past iterations</h3>
+  <p>Block 4 · 2025, 2026</p>
+</section>
+
+<section class="teaching-course" aria-labelledby="romal">
+  <h2 class="section-heading" id="romal"><a href="https://kurser.ku.dk/course/NDAK26002U/">Robustness in Machine Learning (RoMaL)</a></h2>
+  <p class="course-term"><strong>Spring · Block 3</strong> · Early February to mid-April</p>
+  <h3 class="entry-title">Selected topics at training time</h3>
+  <ul>
+    <li><strong>Learning with noisy labels</strong> — how different forms of label noise affect what a learner can recover.</li>
+    <li><strong>Robust estimation</strong> — estimating a mean or fitting a linear regression model when some observations are corrupted.</li>
+    <li><strong>Distributed learning</strong> — training a model when some participating clients send noisy or faulty updates.</li>
+  </ul>
+  <h3 class="entry-title">Selected topics at prediction time</h3>
+  <ul>
+    <li><strong>Distribution shift</strong> — how predictions hold up when the test distribution differs from the training distribution.</li>
+    <li><strong>Adversarial robustness</strong> — how deliberate changes to an input can alter a prediction.</li>
+    <li><strong>Certified robustness</strong> — proving that a prediction remains stable under a specified set of input perturbations.</li>
+  </ul>
+  <h3 class="entry-title">Past iterations</h3>
+  <p>None yet.</p>
+</section>
+
+</main>
+
+<footer class="site-footer site-container">
+  <p class="footer-identity">FoRML<span>University of Copenhagen</span></p>
+  <p>© 2026 Amartya Sanyal</p>
+</footer>
+</body>
+</html>
