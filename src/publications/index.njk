@@ -94,9 +94,13 @@ permalink: /publications/index.html
             {%- endfor -%}
           </p>
 <div class="flex flex-wrap items-center gap-2 mb-1">
+  {% if venueRaw %}
   <button type="button" class="venue-label venue-filter" data-venue="{{ 'preprint' if venueKey == 'arxiv' else venueKey }}" aria-label="Filter by {{ venueTag }}" aria-pressed="false">
     {{ venueTag }}
   </button>
+  {% elif p.entryTags.note %}
+  <span class="venue-label">{{ p.entryTags.note | escape }}</span>
+  {% endif %}
   {% for extraVenue in extraVenueTokens %}
     {% set extraVenueKey = extraVenue.trim() | lower %}
     {% if extraVenueKey and extraVenueKey in extraVenueMap and extraVenueMap[extraVenueKey][0] != venueTag %}
